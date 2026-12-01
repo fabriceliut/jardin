@@ -1,4 +1,7 @@
 title:               Jardin Liut.
+description:         "Notes et ressources de Fabrice Liut sur le design systémique, la coopération et les façons de prendre soin de soi, du collectif et du monde."
+social_image:        /assets/partage-jardin-liut.jpg
+social_image_alt:    "Jardin Liut. Le jardin numérique de Fabrice Liut, illustré par une jeune pousse sur fond sombre."
 url:                 https://jardin.liut.me
 include:             ['_pages']
 exclude:
