@@ -16,6 +16,8 @@ Travailler son réseau en interne mais aussi en externe.
 
 Parler à vos collègues qui portent des rôles très différents et pensent autrement, pour vous créer une compréhension à 360° de votre organisation.
 
+La [[Pensée systémique|pensée systémique]] donne une façon de relier ces points de vue et de comprendre les interdépendances dans l’organisation.
+
 Passer du temps avec les leaders de votre entreprise.
 
 - Même s'ils sont dans des départements différents.

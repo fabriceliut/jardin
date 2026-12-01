@@ -27,6 +27,8 @@ Si mon lecteur type est bloqué dans une problématique, c’est cette probléma
 
 > “Vous avez vraiment de grandes difficultés à recruter en ce moment ?” - “vous n’arrivez plus à répondre à toutes les demandes et traiter tout ce qui doit l’être pour piloter le plus efficacement possible votre entreprise ?” - “le manque de communication dans vos équipes empêche littéralement d’avancer dans les projets ?”
 
+Cette démarche transpose à l’écriture un réflexe de [[Recherche design terrain|recherche design terrain]] : partir de ce que les personnes vivent et cherchent à résoudre.
+
 Voici quelques exemples qui vont adresser des personnes différentes mais c’est toujours tourné pour faire effet miroir de ce qu’il est en train de se passer dans leur tête en ce moment.
 
 Et oui, vous allez me dire “mais c’est logique” de commencer un contenu de cette manière et je vous dirai oui, c’est logique… mais qu’est-ce que j’ai mis le temps !

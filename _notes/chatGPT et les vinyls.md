@@ -16,6 +16,8 @@ Il est alors possible de dédoubler à l'infini un même objet MP3 et de l'envoy
 
 Pourtant de nos jours, il reste encore des vinyles. C'est une histoire de passionnés et ce qui m'intéresse pour cette note c'est le rapport à la rareté. Certains morceaux de musique ne se trouvent que sur ces objets physiques. Aucun fichier à envoyer facilement, aucune ligne à streamer en un clic.
 
+[[L'analogie entre l'écriture assistée par IA et la création musicale|L’analogie entre l’écriture assistée par IA et la création musicale]] prolonge le parallèle en regardant comment les outils numériques transforment le geste créatif lui-même.
+
 Il faut l'objet rare pour jouer et écouter la musique. La musique par cet intermédiaire physique du vinyle devient précieuse et parfois même très précieuse, avec des vinyles qui peuvent valoir des milliers d'euros.
 
 ## Et le lien avec chatGPT

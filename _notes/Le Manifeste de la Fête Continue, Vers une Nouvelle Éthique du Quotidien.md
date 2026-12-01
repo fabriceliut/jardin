@@ -12,6 +12,8 @@ tags:
 
 Pourquoi avons-nous relégué le partage, l'allégresse et l'extraordinaire à des cases si étroites de notre calendrier ? Au fil du temps, la "fête" est devenue une simple parenthèse, un soulagement bruyant accordé après l'effort, plutôt que la trame même de notre existence. Pourtant, en 2026, pour ceux d'entre nous qui ont la chance de ne plus être dans une lutte quotidienne pour la survie, une question vertigineuse se pose : puisque nous en avons les moyens matériels et structurels, pourquoi la vie ne serait-elle pas une fête permanente ?
 
+La note sur les [[joies actives|joies actives]] explore une façon de faire une place à la joie dans les gestes ordinaires.
+
 ## 1. Nos Freins : Pourquoi nous résistons à l'état de fête
 
 Face à cette possibilité, un malaise surgit. Historiquement, l'humain a construit la fête sur le principe du contraste : pour qu'un moment soit spécial, il fallait qu'il soit rare. Si nous peinons tant à généraliser cet état, c'est que nous sommes entravés par des biais profonds :

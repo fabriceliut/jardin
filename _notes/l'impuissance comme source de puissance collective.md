@@ -20,6 +20,8 @@ c'est déjà accepter ma vulnérabilité sans honte et en faire l'opportunité d
 
 **l'autre se sentira alors "puissant"** : en effet, je viens de lui dire qu'il y a en lui des solutions que je n'ai pas. demander de l'aide c'est faire un cadeau à l'autre. qui n'aime pas se sentir utile?
 
+Demander de l’aide ouvre aussi la question de la confiance : [[Faire confiance par la coopération et sans forcer|Faire confiance par la coopération et sans forcer]] explore comment elle grandit au fil d’actions partagées.
+
 accepter nos vulnérabilités et plus largement notre impuissance favorise les interconnexions avec les autres, les coopérations et ainsi le faire ensemble, en se basant sur des valeurs de transparence, de soutien et d'entre-aide.
 
 **et si accepter qu'on ne sait pas et qu'on arrive pas à s'en sortir était justement LA solution pour s'en sortir et évoluer?** ce serait se rendre service à soi mais aussi aux autres en même temps.

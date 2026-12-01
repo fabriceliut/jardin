@@ -8,6 +8,8 @@ tags:
 ---
 La posture d'accompagnant doit respecter des étapes et un rythme pour travailler avec une organisation : celles de l'organisation elle-même.
 
+Les [[Temporalités des transformations|Temporalités des transformations]] approfondissent cette question du rythme : comment avancer avec une organisation au fil de ce qu’elle est prête à changer ?
+
 ### Quelques étapes clés
 
 - rentrer dans le système

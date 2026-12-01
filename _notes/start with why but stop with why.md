@@ -13,6 +13,8 @@ Se poser la question "pourquoi" est un point de départ nécessaire quand il s'a
 Cela dit, lorsqu'on remonte le chemin jusqu'à ce pourquoi, on peut remonter très très haut. Et souvent, on risque aussi de remonter trop haut, par exemple, sur des raisons d'être comme celle de sauver la planète: ce pourquoi peut paraître bien trop énorme pour un seul humain, on risque de se sentir noyé, perdu, impuissant.
 Alors on peut redescendre, revenir sur quelque chose de plus orienté, de plus précis, le "comment" de ce pourquoi qui colle à notre identité individuelle. mais désormais, on sait pourquoi notre travail de demain, notre "comment" et notre "quoi" est important. On peut l'incarner.
 
+[[Le paradoxe de l'action lointaine, chemin vers un impact plus authentique|Le paradoxe de l’action lointaine]] développe ce retour vers une zone d’action concrète. La note [[Intention profonde|Intention profonde]] approfondit la question de ce qui donne une direction à l’action.
+
 Face à beaucoup de problèmes systémiques à la surface de notre planète, il n'y a d'ailleurs pas forcément intérêt de trop se demander "pourquoi".
 
 « Pourquoi se soigner ? » - « pourquoi être en bonne santé ? » - ces questions ne mènent pas très loin par exemple. La santé, c'est tout ce qu'on a pour apprécier l'expérience de vivre. Alors au quotidien, on peut surtout se demander "comment être en bonne santé?" et ensuite "qu'est-ce que je peux mettre en place pour assurer ma santé?".

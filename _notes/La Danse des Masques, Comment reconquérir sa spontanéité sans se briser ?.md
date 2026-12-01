@@ -18,6 +18,8 @@ Avant de vouloir s'évader, il faut comprendre la nature de la cellule. Souvent,
 
 Pourtant, comme nous le rappelle **Carl Jung**, ces masques que nous portons (notre _Persona_) ne sont pas uniquement des mensonges. Ce sont des digues contre le chaos. La spontanéité pure est terrifiante : sans filtre, nous sommes nus face à l'inconnu. Le rôle de l'employé modèle ou du citoyen poli est une armure qui nous rassure autant qu'elle rassure les autres.
 
+On peut aussi explorer ces masques en changeant volontairement de personnage, comme dans [[l'expérience du jeu de rôle|L’expérience du jeu de rôle]]. La distinction entre [[L'être et l'étant|l’être et l’étant]] ouvre une autre lecture de ce que chacun perçoit derrière ses rôles.
+
 De même, **Spinoza** nous inviterait à la compassion : ceux qui nous entourent ne sont pas "méchants". Ils sont, eux aussi, pétris d'affects tristes — la peur de manquer, la peur du jugement, la honte. Ils se contractent pour survivre. Comprendre cela est la première étape : on ne se libère pas en jugeant ses geôliers, mais en comprenant que les verrous sont posés par la peur, non par la malice.
 
 ![[facteurs de contraction.jpeg]]

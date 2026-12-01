@@ -13,6 +13,8 @@ I help the people I work with to manage their projects and organize their knowle
 
 Then, I can ask questions to detect what people need and precise them how I can help.
 
+[[investir dans les questions|Investir dans les questions]] develops the next step: asking better questions to find out what someone actually needs.
+
 - you are facing complex and wicked problems ? Ooo cool I love complexity • I can help you with systems thinking tools created to solve complex problems
 
 Do you want to talk about it more precisely ?

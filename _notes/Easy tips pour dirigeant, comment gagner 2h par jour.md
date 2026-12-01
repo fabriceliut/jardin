@@ -15,6 +15,8 @@ J’ai bien dit +2 h par jour, et ce n’est pas une accroche à clic. Et c’es
 - Améliorer la délégation des tâches et du pilotage
 - Améliorer la gestion et le partage de la connaissance et des savoirs métiers
 
+Pour travailler sur les deux premiers points, [[les niveaux de gestion des communications|Les niveaux de gestion des communications]] aide à choisir le bon canal selon ce qu’on a à se dire.
+
 5 x 30 min par jour, ce qui fait 2 h 30.
 
 La question derrière : combien de temps ça prend pour apprendre ce qu’il faut et mettre en place le nécessaire pour gagner au moins ces 2 h ?

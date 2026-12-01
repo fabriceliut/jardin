@@ -18,6 +18,8 @@ Par contre, développer une identité sincère, originale, remarquable parce qu�
 
 Vous pouvez aussi devenir 3sec utile, efficace, bénéfique.. si vous faites l’effort d’être sincère et généreux dans vos contenus. Vous pouvez aussi être fun, agréable etc.. toutes les caractéristiques de votre identité propre.
 
+[[comment écrire plus juste sur les réseaux sociaux pour des contenus plus utiles pour votre audience|Comment écrire plus juste sur les réseaux sociaux]] développe la partie sur l’écriture utile au lecteur. Le [[Guide book apprendre à vendre|guide pour apprendre à vendre]] poursuit cette réflexion du côté de la relation commerciale.
+
 Si plusieurs 3sec font du bien à une personne de votre « audience » ça invite forcément cette personne à vouloir vous contacter, vous suivre de plus près, en savoir plus. Comme vous le faites certainement vous avec d’autres, elle va suite aux 3sec aller voir votre page profile, votre site, peut-être s’abonner à votre newsletter, compte YouTube etc… Elle va peut-être aussi vous contacter directement, vous proposer de se rencontrer, d’échanger etc… **Ce ne sera plus une personne de votre audience mais de votre communauté proche. Et ainsi, si vous animez votre communauté, vous allez créer des opportunités pour toutes ces personnes proches de vous en continuant de leur offrir des contenus pertinents, utiles etc..**
 
 Avec tout ce travail, qui s’il est aligné et sincère vous donnera de l’énergie plus que vous en prendre, vous pourrez ainsi générer une terreau fertile à de belles opportunités pour vous aussi!

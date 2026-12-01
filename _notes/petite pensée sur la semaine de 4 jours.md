@@ -14,6 +14,8 @@ La semaine de 4 jours est devenue la nouvelle norme dans votre entreprise? Est-c
 
 Cette expérimentation même sur 2 semaines seulement va faire émerger des enjeux de l’entreprise à adresser sans forcément basculer sur 4 jours tout de suite.
 
+La note [[Soustraire avant d’ajouter|Soustraire avant d’ajouter]] prolonge ce test : chercher d’abord les réunions, étapes ou validations qu’on peut retirer pour libérer du temps.
+
 **La semaine de 4 jours est une conséquence à des améliorations internes. Elle doit se manifester quasi naturellement.**
 
 Si elle est imposée elle risque de créer des externalités négatives : travailler plus tard, faire des heures sup, densifier encore plus les 4 jours de travail, augmenter la surcharge cognitive et la fatigue etc…

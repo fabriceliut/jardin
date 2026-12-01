@@ -29,6 +29,8 @@ Et pourtant, chacun de ces groupes animaux communique parfaitement pour atteindr
 
 Les végétaux s’en sortent aussi sans même se déplacer.
 
+La [[La stigmergie mieux que l’intelligence artificielle pour gérer la complexité|stigmergie]] offre une piste : des traces laissées dans l’environnement permettent de coordonner des actions sans devoir tout se dire.
+
 Et nous les humains, impossible de nous mettre d’accord et d’arriver à communiquer à l’oral suffisamment pour coopérer avec fluidité...
 
 Est-ce que le langage parlé n’est pas primaire ? Est-ce que des enseignements ne sont pas à tirer du reste du vivant pour remettre en question nos choix de communication pour coopérer ?

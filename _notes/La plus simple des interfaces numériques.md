@@ -12,7 +12,7 @@ tags:
 Depuis maintenant plus de 10 ans, je me passionne à suivre l’évolution de nos outils numériques, en tant qu’accompagnant à la gestion de projet, gestion de la connaissance, mais aussi en tant qu'UX Designer.
 
 Je suis passé par tous les types d’applications et d’interfaces pour en arriver aujourd’hui à ce qui est pour moi le plus fonctionnel, efficace et agréable : les applications avec le moins d’interface graphique possible.
-- Roam Research
+- [[Roam Research]]
 - Tana
 - Obsidian
 

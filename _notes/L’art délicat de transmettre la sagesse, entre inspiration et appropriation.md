@@ -10,6 +10,8 @@ Il y a quelques jours, je suis tombé sur une newsletter qui explorait “la psy
 
 Pourtant, ces idées ne datent pas d’hier. Elles s’enracinent dans des traditions millénaires : l’impermanence bouddhiste, l’individuation selon Jung, les rites de passage étudiés par les anthropologues. Ce sont des concepts solides, éprouvés, qui ont guidé des générations dans les passages de la vie.
 
+La [[nécessité de la diversité dans la transmission culturelle|nécessité de la diversité dans la transmission culturelle]] prolonge cette réflexion sur ce qu’on préserve quand on rend visibles les traditions d’où viennent nos idées.
+
 
 ## **Le piège de la personnalisation**
 

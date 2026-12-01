@@ -37,6 +37,8 @@ tags:
 - online - offline - hybride
  local - global
 
+La note [[community design|Community design]] prolonge ces exemples en revenant sur la conception des conditions qui aident une communauté à prendre forme.
+
 > _the internet eliminates geography_
 
 - le contexte culturel

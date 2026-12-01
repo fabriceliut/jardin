@@ -13,6 +13,8 @@ Un leader, un influenceur, une tête de réseau etc. c’est une personne qui es
 
 Cette personne est un nœud 🪢 et elle a la responsabilité de répondre aux demandes sérieuses qui lui sont adressées : sinon ces demandes vont tomber dans les abîmes d’une boîte mail et « le client » se retrouve laissé à lui-même pour trouver une autre personne pour répondre à son besoin.
 
+La note sur les [[logique et nécessité des interrelations pour faire système en archipels|interrelations qui font système en archipels]] développe cette idée : un réseau gagne en capacité d’agir quand ses membres peuvent se relayer.
+
 Très difficile de tenir cette responsabilité pour ces leaders et pourtant, c’est autant d’opportunités qui vont mourir.
 
 Imaginez un dirigeant prêt à transformer son entreprise dans le sens des nécessités écologiques et qui n’est rassuré de le faire qu’avec notre leader en question : s’il ne répond pas c’est le risque de remettre à plus tard une intention sérieuse et peut-être même de la remettre à jamais.

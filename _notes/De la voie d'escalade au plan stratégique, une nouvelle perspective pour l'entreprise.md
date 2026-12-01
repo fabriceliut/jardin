@@ -11,6 +11,8 @@ Imagine-toi au pied d'une paroi d'escalade. Tu lèves les yeux et observes la vo
 
 **En tant que dirigeant ou entrepreneur, tu te retrouves souvent dans une situation similaire lorsque tu élabores un plan d'action**. Le plan est là, clair et détaillé, mais tu sais que le chemin sera parsemé d'imprévus. Comme en escalade, où l'expérience affine ta capacité à visualiser, en entreprise, l'expérience te permet de mieux anticiper les obstacles. Mais rien ne remplace la pratique réelle.
 
+En entreprise, une première prise peut prendre la forme d’un essai limité : [[Un petit pas produit l’information qui manque pour décider|Un petit pas produit l’information qui manque pour décider]] développe cette façon de tester ses hypothèses sur le terrain.
+
 Une fois sur la voie, tu réalises que ce que tu avais prévu dans ta tête ne se passe pas exactement comme prévu. Chaque prise te demande de t'adapter, de réagir en temps réel, de bouger autrement et de découvrir des positions que tu n'avais jamais prises. En entreprise, même la meilleure équipe peut être surprise par des imprévus. C'est là qu'intervient **l'importance du feedback externe**. Comme un autre grimpeur qui te guide, un facilitateur ou consultant externe peut offrir une perspective précieuse, aidant à ajuster le plan en cours de route.
 
 **L'escalade nous enseigne que visualiser un plan, même avec précision, ne garantit pas son succès**. Il est crucial de coopérer, de tester, de s'adapter et de progresser pas à pas. Accepter les imprévus et ajuster la prise finale est essentiel pour atteindre l'objectif initial. Parfois, la prise finale change, et c'est là que l'agilité et l'adaptabilité deviennent des atouts indispensables.

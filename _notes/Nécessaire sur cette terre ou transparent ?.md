@@ -8,6 +8,8 @@ tags:
 ---
 C'est souvent ce que je ressens : un jour, j’éprouve le besoin d’être indispensable aux autres, et le lendemain, je me sens carrément invisible. Ce qui est intéressant, c’est qu’en réalité, personne n’est vraiment nécessaire. Et pourtant, chacun porte en lui quelque chose d’unique à offrir au monde.
 
+[[L'Illusion du Sauveur, De l'Épuisement d'Être Intéressant à l'Alignement|L’Illusion du Sauveur]] explore aussi ce qui se joue quand l’envie de contribuer se confond avec le besoin de se sentir indispensable.
+
 Cela me ramène souvent à la question de ma propre responsabilité. Personne ne viendra frapper à ma porte pour me dire : « Hé, on a besoin de toi, oui, TOI, et personne d’autre ! »
 Et pourtant, au fond, je crois que nous rêvons tous de ce moment : ne rien avoir à faire et que les autres viennent à nous, que ce soit pour le travail ou même en amitié.
 Parfois, on se raconte cette histoire : « Je suis unique, j’ai des qualités, je suis une bonne compagnie... ce devrait être normal que les autres viennent me chercher. »

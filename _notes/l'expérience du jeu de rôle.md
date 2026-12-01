@@ -12,6 +12,8 @@ Il est envisageable de penser que **nous vivons tous dans la peau d’un person
 
 Certains même ont **plusieurs personnages**, qu’ils utilisent suivant le contexte dans lequel ils sont, par exemple le personnage professionnel et privé, pour rester sur les deux entités les plus connues. Comme on dit souvent, **“nous ne sommes pas la même personne au travail qu’à la maison”**.
 
+[[L'être et l'étant|L’être et l’étant]] aborde cette question sous un angle philosophique : qu’est-ce qui, en nous, demeure à travers les rôles que nous jouons ?
+
 Suivant certains courants de pensée, on appelle ça **l’Ego**, ce personnage principal auquel **on est attaché** et qui peut lui-même jouer de temps en temps des sous-personnages (l’ego Professionnel par exemple). Cette reconnaissance en l’Ego comme étant “Moi” intègre le fait que la personne **se retrouve complètement séparée de son Être profond**, l’Ego étant simplement une création du mental et non l’essence d’un individu. Il peut y avoir une complexité de “couches d’ego” assez lourde.
 
 **Prenons par exemple, Martin, un ami imaginaire.**

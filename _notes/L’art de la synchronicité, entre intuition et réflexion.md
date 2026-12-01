@@ -11,6 +11,8 @@ On aime souvent parler des synchronicités positives, ces petits hasards qui fon
 
 Ces signes, qu’ils soient lumineux ou plus sombres, peuvent être vus comme des messages de notre inconscient, ou des invitations à regarder autrement ce qui se joue dans nos vies. Ce n’est pas une science exacte, ni une chasse aux signes cachés partout, mais plutôt un art d’être attentif à ce qui se présente, avec simplicité.
 
+La note sur l’[[Inconscient|inconscient]] prolonge cette question de ce que nos associations et nos réactions peuvent nous apprendre sur nous-mêmes.
+
 Alors, comment naviguer dans tout ça sans se perdre dans l’interprétation ou, au contraire, passer à côté de l’essentiel ? Quelques pistes toutes simples :
 
 - Prendre le temps d’observer ce qui se passe, sans vouloir tout comprendre tout de suite.

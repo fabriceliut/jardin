@@ -16,6 +16,8 @@ L'objectif de cette démonstration est éminemment pratique : **quelle que soit 
 
 Pour cheminer juste et décider avec justesse, il est nécessaire de se situer au **Point Zéro** : l'instant présent perçu par le corps, une zone atemporelle et non spatiale où la vie s'éprouve avant d'être traduite en données par le mental.
 
+La [[vision du moment présent|Vision du moment présent]] aborde cette attention à l’instant à partir de l’expérience vécue.
+
 ## 1. La critique des "lunettes" de Kant
 
 Emmanuel Kant, dans sa _Critique de la raison pure_, affirmait que l'espace et le temps ne sont pas des réalités extérieures, mais des **formes a priori de notre sensibilité**. Ce sont des "lunettes" que nous portons en permanence.

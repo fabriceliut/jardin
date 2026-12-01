@@ -20,6 +20,8 @@ La première chose qui m'a frappé, c'est ce rapport au jeu, à la rigolade. Les
 
 Ça reconnecte à la part enfant et adolescente en nous, ou peut-être ça la libère simplement.
 
+Cette place du jeu et de l’émerveillement rejoint une autre réflexion du jardin, [[remplacer l'ambition et l'engagement par le jeu|Remplacer l’ambition et l’engagement par le jeu]].
+
 ---
 
 ## Voir au-delà des apparences

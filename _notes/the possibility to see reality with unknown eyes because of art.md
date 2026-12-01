@@ -21,4 +21,6 @@ to art, we can open ourself today to other realities we can’t imagine by ourse
 
 artists to open our perceptions doors (as [@aldouxhuxley](https://twitter.com/aldouxhuxley) could say)...
 
+The note on [[Aldous Huxley|Aldous Huxley]] follows this idea of opening the doors of perception to see familiar things differently.
+
 Sometime I forget that the only thing I know is that I know nothing... thx Socrate, thx people who put new questions in my head. Thx art 🖼 to open my windows 🪟 everyday.

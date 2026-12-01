@@ -14,6 +14,8 @@ Safi Bahcall, physicien à Stanford, a modélisé ce qu'il appelle les **"transi
 
 Mais quand tu bouges — nouvelles conversations, nouvelles villes, nouveaux projets — ton **taux de collision** avec de nouveaux nœuds du réseau augmente de façon **non linéaire**. Double ton mouvement et ta probabilité de rencontre sérendipiteuse ne double pas. _Elle quadruple._ Parce que chaque nouvelle personne te connecte à **tout son réseau**, pas seulement à elle.
 
+Multiplier les occasions pose ensuite une autre question : [[qu'est-ce qu'une réelle opportunité ?|comment reconnaître une réelle opportunité]] quand plusieurs pistes s’ouvrent ?
+
 C'est un effet de levier invisible. Et il est massif.
 
 ## Les gens "chanceux" ne sont pas plus intelligents

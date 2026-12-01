@@ -18,6 +18,8 @@ Je découvre peu à peu un paradoxe dans ma propre démarche :
 
 > Pendant que je théorisais sur des solutions pour des problèmes lointains, je négligeais souvent ma zone d'influence immédiate - là où mon impact pourrait être plus concret et tangible.
 
+La note [[penser global mais agir local|Penser global mais agir local]] pose la même question à une autre échelle : comment garder en vue un enjeu vaste et choisir une action à sa portée ?
+
 **C'est un peu comme si je m'inquiétais d'un jardin lointain tout en oubliant d'arroser les plantes juste devant ma porte.**
 
 ## Ce que j'explore : la puissance du périmètre personnel

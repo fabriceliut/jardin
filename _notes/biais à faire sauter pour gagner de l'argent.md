@@ -13,4 +13,6 @@ En effet, derrière la question de 40€ ou 4000€ il y a l’énergie investie
 
 **L’énergie, l’attention et le temps** sont nos ressources les plus précieuses. C’est certainement pour ces éléments qu’il y a tout intérêt à coopérer, préserver ces ressources individuelles et canaliser le tout pour de belles aventures collectives.
 
+La note [[qu'est-ce qu'une réelle opportunité ?|Qu’est-ce qu’une réelle opportunité ?]] reprend cette question sous un angle concret : décider où investir son temps et son énergie.
+
 #Afairepousser 

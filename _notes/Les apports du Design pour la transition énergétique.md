@@ -17,6 +17,8 @@ tags:
 
 **La recherche Design** explore et questionne toutes les dimensions de la transition énergétique par un travail, sur le terrain et avec les différents acteurs de l'énergie mais également les acteurs en lien : mobilité, urbanisme, agriculture, économie, numérique etc...
 
+La note [[Recherche design terrain|Recherche design terrain]] développe cette étape où l’on confronte ses hypothèses aux usages et aux situations observées.
+
 Le travail de Design est produit en groupes transdisciplinaires qui vont coopérer dans une diversité d'ateliers allant de la définition et priorisation des problématiques à adresser à la mise en place des premières actions concrètes de transformation sur le terrain.
 
 **Le designer est aussi facilitateur** : il va permettre une co-construction des projets de transition en mêlant un grand nombre de partie-prenantes, en facilitant leurs échanges et leur communication jusqu'à une prise de décision éclairée, permettant d'assurer un développement des projets de transition en respect des contraintes de chaque secteur et des ambitions écologiques.

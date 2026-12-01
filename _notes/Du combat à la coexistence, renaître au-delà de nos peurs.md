@@ -12,6 +12,8 @@ tags:
 
 Nos mécanismes de défense, forgés par l’évolution, étaient essentiels pour survivre face aux dangers extérieurs. Comme le souligne Yuval Noah Harari dans _Sapiens_, l’histoire humaine est marquée par la nécessité de s’organiser « contre » des forces hostiles pour préserver la vie.
 
+À l’échelle économique, ce passage de la rivalité à la coexistence rejoint une autre question : comment [[basculer d'une vision d'un monde économique de concurrence à coopératif et régénératif|passer de la concurrence à une économie coopérative et régénérative]] ?
+
 L’instinct de survie a ainsi sculpté notre comportement collectif et individuel : la peur n’était pas un simple sentiment, mais un moteur d’unification et de vigilance. Pourtant, les conditions de vie ont radicalement changé. Les menaces de nos ancêtres ont été en grande partie maîtrisées par le progrès scientifique, l’organisation sociale et le développement des institutions.
 
 ## **2. La société du « contre » : un héritage obsolète ?**
