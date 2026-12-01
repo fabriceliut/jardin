@@ -9,6 +9,9 @@
   {%- endif -%}
   {%- assign canonical_url = page.url | absolute_url -%}
   {%- assign page_description = page.description | default: page.excerpt | seo_plain_text: 160 -%}
+  {%- if page_description == empty and page.layout == 'note' -%}
+    {%- assign page_description = page.content | seo_plain_text: 160 -%}
+  {%- endif -%}
   {%- if page.id == 'home' -%}
     {%- assign page_description = site.description -%}
   {%- else -%}

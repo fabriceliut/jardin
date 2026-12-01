@@ -9,7 +9,7 @@ module SeoPlainText
     html.css('br').each { |node| node.replace(' ') }
     html.css('p, h1, h2, h3, h4, h5, h6, li, blockquote').each { |node| node.add_next_sibling(' ') }
 
-    text = html.text.gsub(BidirectionalLinksGenerator::WIKILINK) do
+    text = html.text.gsub(/[[:space:]]+/, ' ').gsub(BidirectionalLinksGenerator::WIKILINK) do
       embed, target = Regexp.last_match.captures
       reference, label = target.split(/\\?\|/, 2)
       next '' if embed == '!'
