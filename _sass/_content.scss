@@ -2,18 +2,22 @@
 // ============================================================
 // NOTE LAYOUT
 // ============================================================
-#notes-entry-container {
-  max-width: 72ch;
+:is(#notes-entry-container, main > article:has(> #notes-entry-container) > header) {
+  max-inline-size: 44rem;
+  margin-inline: auto;
 }
 
 .note-content {
   min-width: 0;
+  font-size: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);
+  line-height: 1.78;
   hyphens: none;
   word-break: normal;
   overflow-wrap: break-word;
 }
 
 .note-content p {
+  margin-block-end: 1.45em;
   hyphens: none;
 }
 
