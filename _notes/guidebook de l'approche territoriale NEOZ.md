@@ -11,8 +11,8 @@ tags:
 *Comment passer d’une idée de projet à une action conçue avec celles et ceux qui font vivre un territoire ? Une démarche issue du travail mené avec NEOZ Conseil, par Fabrice Liut.*
 
 <p>
-  <a class="offre-cta-button" href="https://jardin.liut.me/assets/approche-territoriale/approche-territoriale.epub" type="application/epub+zip" download="approche-territoriale.epub">Télécharger le mini-livre (EPUB)</a>
-  <a href="https://jardin.liut.me/assets/approche-territoriale/approche-territoriale.pdf" type="application/pdf" download="approche-territoriale.pdf">Version PDF (17 pages)</a>
+  <a class="offre-cta-button" href="https://jardin.liut.me/assets/approche-territoriale/approche-territoriale.epub?v=2" type="application/epub+zip" download="approche-territoriale.epub">Télécharger le mini-livre (EPUB)</a>
+  <a href="https://jardin.liut.me/assets/approche-territoriale/approche-territoriale.pdf?v=2" type="application/pdf" download="approche-territoriale.pdf">Version PDF (17 pages)</a>
 </p>
 
 <!-- Ancres des liens vers la première version. -->
@@ -115,7 +115,7 @@ Au premier rendez-vous, présentez l’organisation qui vous envoie, ses intér�
 
 ## 2. Initier les coopérations
 
-*Repère du guide · Jusqu’à quatre mois*
+*Repère du guide · Environ quatre mois*
 
 Retournez vers les personnes rencontrées avec ce que vous avez compris. Montrez la carte, indiquez ce qui manque et demandez ce qu’elles corrigeraient. Qualifiez les liens dans le contexte du projet. Une relation peut être active, fragile, conflictuelle ou inexistante. Nommez ce qui circule entre les acteurs, par exemple une décision, un accès au foncier, une information ou du soutien. La [[Sociodynamique|sociodynamique]] et la lecture des [[Types de relation|relations]] aident à choisir la prochaine conversation. Les positions peuvent changer à mesure que le projet se précise.
 
@@ -242,11 +242,18 @@ Préparez un retour d’expérience qui indique le contexte, la durée, le manda
 
 ### Pays de Fayence · Lire les fonctions du territoire
 
-Le groupe de travail **Terre & Lumière** avait identifié quatre familles d’acteurs à rencontrer. Les exploitants agricoles, les collectivités territoriales, les syndicats et chambres d’agriculture, et les acteurs économiques comme les coopératives. Au Pays de Fayence, la grille d’exploration a rapproché la production agricole et la filière des parfums, le bois-énergie, les cours d’eau et zones d’expansion des crues, le pâturage et le risque incendie, ainsi que les marchés, circuits courts, paysages et activités de plein air. L’équipe s’est aussi entraînée à prendre rendez-vous par téléphone avant les premiers appels. La reconquête de terres agricoles et l’accès à une irrigation adaptée figuraient parmi les questions de terrain. Le relevé distinguait aussi le bon état des cours d’eau, les espèces envahissantes et la prédation, la sécheresse, le risque d’incendie, les déplacements principalement automobiles et la contribution des forêts et prairies au cycle du carbone. Côté usages, il citait la randonnée, le vélo, les activités équestres, les marchés, les circuits courts et l’agritourisme. La grille permettait de discuter ensemble de questions habituellement traitées par des acteurs différents.
+Le groupe de travail **Terre & Lumière** avait identifié quatre familles d’acteurs à rencontrer. Les exploitants agricoles, les collectivités territoriales, les syndicats et chambres d’agriculture, et les acteurs économiques comme les coopératives. L’équipe s’est entraînée à prendre rendez-vous par téléphone avant les premiers appels. Au Pays de Fayence, elle a croisé quatre lectures du territoire.
+
+- **Approvisionnement.** Reconquête de terres agricoles, production pour l’alimentation locale et la filière des parfums, potentiel du bois-énergie.
+- **Régulation.** Irrigation adaptée, bon état des cours d’eau et zones d’expansion des crues. Le relevé aborde aussi les espèces envahissantes, la prédation, la sécheresse, le rôle du pâturage face au risque d’incendie et les émissions liées aux déplacements principalement automobiles.
+- **Usages socioculturels.** Paysages, randonnée, vélo, activités équestres, marchés, circuits courts et agritourisme.
+- **Fonctions de soutien.** Protection des ressources en eau dans la perspective du cycle de l’eau, et contribution des forêts et des prairies au cycle du carbone.
+
+La grille a permis de rapprocher des questions habituellement traitées par des acteurs différents.
 
 ### La Piège · Donner de quoi décider ensemble
 
-**Laurine**, membre de l’équipe EDF Renouvelables et familière du milieu agricole local, a rejoint l’exploration. Lors du premier rendez-vous de co-construction, les personnes présentes ont demandé une carte, des ordres de grandeur et des scénarios à examiner. Le président de l’intercommunalité a pris un rôle dans la mise en place d’une gouvernance ouverte, démocratique et inclusive. Des syndicats étaient envisagés en appui. Les personnes présentes voulaient pouvoir discuter sur une carte de la taille envisagée et de l’économie créée. Les échanges précédents avaient surtout eu lieu à l’oral. Le groupe de travail avait envisagé la méthode Mactor et relevé le temps qu’elle demandait. Une carte simple aurait déjà donné aux acteurs un objet à corriger et à comparer ensemble.
+**Laurine**, membre de l’équipe EDF Renouvelables et familière du milieu agricole local, a rejoint l’exploration. Lors du premier rendez-vous de co-construction, les personnes présentes ont demandé une carte pour discuter de la taille et de l’économie du projet. Le retour d’expérience relève aussi le manque d’estimations chiffrées et de scénarios à comparer. Le président de l’intercommunalité a pris un rôle dans la mise en place d’une gouvernance ouverte, démocratique et inclusive. Des syndicats étaient envisagés en appui. Les échanges précédents avaient surtout eu lieu à l’oral. Le groupe de travail avait envisagé la méthode Mactor et relevé le temps qu’elle demandait. Une carte simple aurait déjà donné aux acteurs un objet à corriger et à comparer ensemble.
 
 Les priorités relevées variaient d’un terrain à l’autre. Le manuscrit signale une question autour des aides ICHN à La Piège, la volonté de devenir un territoire à énergie positive et la dépendance aux produits phytosanitaires dans le Gers, ainsi que la sécheresse dans l’Allier. Ces relevés rendent compte des questions de l’époque de l’exploration. Le groupe de travail chez EDF Renouvelables avait formulé son intention ainsi : « Construire demain, valorisons ensemble les potentiels de votre territoire. »
 
