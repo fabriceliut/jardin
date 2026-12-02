@@ -176,11 +176,10 @@
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
-      "command-palette:Open command palette": false,
-      "markdown-importer:Open format converter": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "0dad8a41e65f0c71",
+  "active": "d97a1e12e84d83f0",
   "lastOpenFiles": [
     "_notes/De l’efficacité opérationnelle à la régénération du vivant.md",
     "_notes/Soustraire avant d’ajouter.md",

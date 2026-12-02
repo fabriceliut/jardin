@@ -4,5 +4,6 @@
   "cssTheme": "Verso",
   "accentColor": "",
   "interfaceFontFamily": "iA Writer Quattro S",
-  "textFontFamily": "iA Writer Quattro S"
+  "textFontFamily": "iA Writer Quattro S",
+  "showRibbon": true
 }
