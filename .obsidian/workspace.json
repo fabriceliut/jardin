@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_notes/Soustraire avant d’ajouter.md",
+                "file": "_notes/Entropie.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Soustraire avant d’ajouter"
+              "title": "Entropie"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Un jeu pour comprendre les systèmes complexes et les écosystèmes.",
+                "query": "entropie",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -76,7 +76,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -179,10 +180,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d97a1e12e84d83f0",
+  "active": "0dad8a41e65f0c71",
   "lastOpenFiles": [
-    "_notes/De l’efficacité opérationnelle à la régénération du vivant.md",
     "_notes/Soustraire avant d’ajouter.md",
+    "_notes/De l’efficacité opérationnelle à la régénération du vivant.md",
     "_notes/émergence de structure logique utilisable.md",
     "_pages/index.md",
     "_notes/mon intention du moment.md",
